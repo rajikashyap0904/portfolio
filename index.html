@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Raji Kashyap Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">PORTFOLIO</h1>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Project Details</a>
+    <a href="#skills">Skills</a>
+    <a href="#recommend">Recommendations</a>
+    <i class="fa-solid fa-house home-icon" onclick="scrollToTop()"></i>
+  </nav>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <img src= "./photo_2025-12-23_22-22-34.jpg" alt="profile">
+  <h2>RAJI KASHYAP</h2>
+  <p>
+    I am a BCA student with a strong interest in web development and Data Analytics. I enjoy creating interactive and user-friendly websites.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <div class="skill">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919827.png">
+    <span>HTML</span>
+  </div>
+
+  <div class="skill">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919826.png">
+    <span>CSS</span>
+  </div>
+
+  <div class="skill">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1024px-Unofficial_JavaScript_logo_2.svg.png">
+    <span>JS</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <ul>
+    <li>AI Face Recognition Attendance System</li>
+    <li>Blockchain Security Analysis</li>
+    <li>3D Portfolio Website</li>
+  </ul>
+</section>
+
+<!-- RECOMMENDATIONS -->
+<section id="recommend" class="section">
+  <h2>Recommendations</h2>
+
+  <ul id="recommendList">
+    <li>Excellent problem-solving skills</li>
+    <li>Very dedicated and hardworking</li>
+    <li>Great team player</li>
+  </ul>
+
+  <input type="text" id="newRec" placeholder="Add recommendation">
+  <button onclick="addRecommendation()">Submit</button>
+</section>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, pink);
+  color: white;
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  text-align: center;
+    align-items: center;
+    letter-spacing: 2px;
+    justify-content: center;
+}
+
+/* NAVBAR */
+nav a {
+  position: relative;
+  margin: 0 12px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: white;
+  left: 0;
+  bottom: -5px;
+  transition: 0.4s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.home-icon {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  width: 85%;
+  margin: 50px auto;
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 0.8s;
+}
+
+.section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+/* ABOUT */
+#about img {
+  width: 140px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* SKILLS */
+.skill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.25);
+  transition: 0.4s;
+}
+
+.skill:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px white;
+}
+
+.skill img {
+  width: 35px;
+}
+
+/* PROJECTS */
+#projects ul li {
+  margin: 10px 0;
+}
+
+/* INPUT & BUTTON */
+input {
+  padding: 10px;
+  width: 70%;
+  border-radius: 20px;
+  border: none;
+  margin-top: 15px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: white;
+  color:pink;
+  transition: 0.4s;
+}
+
+button:hover {
+  background: gold;
+  transform: scale(1.1);
+}
+
+/* TOAST */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: white;
+  color: black;
+  padding: 15px 25px;
+  border-radius: 10px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.5s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
